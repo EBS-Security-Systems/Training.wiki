@@ -1,8 +1,8 @@
-## Treinamento para participar de projetos escolares na área de programação
+# Treinamento para participar de projetos escolares na área de programação
 
-<a href="https://forms.gle/fYqa5JedAjEbSqWU9" target="_blank"><img src="https://img.shields.io/badge/Inscrições-blue?style=flat" style="height: 30px"/></a>
-<a href="https://classroom.google.com/c/NTQzNjQ1NjgyNTMw?cjc=yxah6r7" target="_blank"><img src="https://img.shields.io/badge/Classroom-white?style=flat" style="height: 30px"/></a>
-<a href="https://drive.google.com/file/d/1jkI93DBnnOsaubU5Ganqzi5x2l0TNXXN/view?usp=sharing" target="_blank"><img src="https://img.shields.io/badge/Slides-red?style=flat" style="height: 30px"/></a>
+<a href="https://forms.gle/fYqa5JedAjEbSqWU9" target="_blank"><img src="https://img.shields.io/badge/Inscrições-blue?style=flat" style="height: 80px"/></a>
+<a href="https://classroom.google.com/c/NTQzNjQ1NjgyNTMw?cjc=yxah6r7" target="_blank"><img src="https://img.shields.io/badge/Classroom-white?style=flat" style="height: 90px"/></a>
+<a href="https://drive.google.com/file/d/1jkI93DBnnOsaubU5Ganqzi5x2l0TNXXN/view?usp=sharing" target="_blank"><img src="https://img.shields.io/badge/Slides-red?style=flat" style="height: 90px"/></a>
 
 
 <br>
@@ -28,7 +28,7 @@
 <!--
 | | | | | 
 | - | - | - | - |-->
-<a href="https://github.com/AGRO-CETEP" target="_blank"><img src="https://img.shields.io/badge/AGRO%20CETEP-gold?style=flat" style="height: 30px"/></a>  <a href="https://github.com/EBS-Security-Systems" target="_blank"><img src="https://img.shields.io/badge/EBS Security Systems-nocolor?style=flat" style="height: 30px"/></a>  <a href="https://github.com/Fenix-Line" target="_blank"><img src="https://img.shields.io/badge/Fenix Line Innovation-purple?style=flat" style="height: 30px"/></a>  <a href="https://github.com/NiltonSilva10/PIBIC-EM" target="_blank"><img src="https://img.shields.io/badge/PIBIC EM UFRB-white?style=flat" style="height: 30px"/></a> 
+<a href="https://github.com/AGRO-CETEP" target="_blank"><img src="https://img.shields.io/badge/AGRO%20CETEP-gold?style=flat" style="height: 90px"/></a>  <a href="https://github.com/EBS-Security-Systems" target="_blank"><img src="https://img.shields.io/badge/EBS Security Systems-nocolor?style=flat" style="height: 90px"/></a>  <a href="https://github.com/Fenix-Line" target="_blank"><img src="https://img.shields.io/badge/Fenix Line Innovation-purple?style=flat" style="height: 90px"/></a>  <a href="https://github.com/NiltonSilva10/PIBIC-EM" target="_blank"><img src="https://img.shields.io/badge/PIBIC EM UFRB-white?style=flat" style="height: 90px"/></a> 
 
 #### É muito importente trabalhar em um estágio para conclusão do curso técnico em informática
 
